@@ -68,11 +68,11 @@ Your sponsorship tells me that the software I've written has impacted your day-t
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/totaldebug/luxmodbus/pull/13) in [totaldebug/luxmodbus](https://github.com/totaldebug/luxmodbus)
-2. 🎉 Merged PR [#12](https://github.com/totaldebug/luxmodbus/pull/12) in [totaldebug/luxmodbus](https://github.com/totaldebug/luxmodbus)
-3. 💪 Opened PR [#13](https://github.com/totaldebug/lumen/pull/13) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
-4. 💪 Opened PR [#13](https://github.com/totaldebug/luxmodbus/pull/13) in [totaldebug/luxmodbus](https://github.com/totaldebug/luxmodbus)
-5. 💪 Opened PR [#12](https://github.com/totaldebug/lumen/pull/12) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
+1. 🗣 Commented on [#7](https://github.com/totaldebug/lumen/pull/7#issuecomment-7532206667) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
+2. 🗣 Commented on [#7](https://github.com/totaldebug/lumen/pull/7#issuecomment-7532110244) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
+3. 🗣 Commented on [#9](https://github.com/totaldebug/lumen/pull/9#issuecomment-7532085077) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
+4. 🗣 Commented on [#6](https://github.com/totaldebug/lumen/pull/6#issuecomment-7530807558) in [totaldebug/lumen](https://github.com/totaldebug/lumen)
+5. 🗣 Commented on [#2](https://github.com/totaldebug/luxmodbus/pull/2#issuecomment-7527561643) in [totaldebug/luxmodbus](https://github.com/totaldebug/luxmodbus)
 <!--END_SECTION:activity-->
 
 </details>
