@@ -68,11 +68,11 @@ Your sponsorship tells me that the software I've written has impacted your day-t
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#51](https://github.com/totaldebug/armadarr-card/pull/51#issuecomment-7613746450) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-2. 🗣 Commented on [#20](https://github.com/totaldebug/armadarr-card/pull/20#issuecomment-7613708226) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-3. 🗣 Commented on [#21](https://github.com/totaldebug/armadarr-card/pull/21#issuecomment-7613704435) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-4. 🗣 Commented on [#32](https://github.com/totaldebug/armadarr-card/pull/32#issuecomment-7613701113) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-5. 🗣 Commented on [#36](https://github.com/totaldebug/armadarr-card/pull/36#issuecomment-7613698134) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+1. ❌ Closed PR [#21](https://github.com/totaldebug/armadarr-card/pull/21) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+2. ❌ Closed PR [#36](https://github.com/totaldebug/armadarr-card/pull/36) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+3. ❌ Closed PR [#46](https://github.com/totaldebug/armadarr-card/pull/46) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+4. ❌ Closed PR [#20](https://github.com/totaldebug/armadarr-card/pull/20) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+5. ❌ Closed PR [#32](https://github.com/totaldebug/armadarr-card/pull/32) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
 <!--END_SECTION:activity-->
 
 </details>
