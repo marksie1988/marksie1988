@@ -68,11 +68,11 @@ Your sponsorship tells me that the software I've written has impacted your day-t
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#21](https://github.com/totaldebug/armadarr-card/pull/21) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-2. ❌ Closed PR [#36](https://github.com/totaldebug/armadarr-card/pull/36) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-3. ❌ Closed PR [#46](https://github.com/totaldebug/armadarr-card/pull/46) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-4. ❌ Closed PR [#20](https://github.com/totaldebug/armadarr-card/pull/20) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
-5. ❌ Closed PR [#32](https://github.com/totaldebug/armadarr-card/pull/32) in [totaldebug/armadarr-card](https://github.com/totaldebug/armadarr-card)
+1. 🗣 Commented on [#1851](https://github.com/totaldebug/atomic-calendar-revive/pull/1851#issuecomment-7810443278) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+2. 🗣 Commented on [#1848](https://github.com/totaldebug/atomic-calendar-revive/pull/1848#issuecomment-7808776070) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+3. 🗣 Commented on [#1845](https://github.com/totaldebug/atomic-calendar-revive/pull/1845#issuecomment-7808684618) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+4. 🔒 Closed issue [#1857](https://github.com/totaldebug/atomic-calendar-revive/issues/1857) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+5. ❗ Opened issue [#1859](https://github.com/totaldebug/atomic-calendar-revive/issues/1859) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
 <!--END_SECTION:activity-->
 
 </details>
