@@ -68,11 +68,11 @@ Your sponsorship tells me that the software I've written has impacted your day-t
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1868](https://github.com/totaldebug/atomic-calendar-revive/issues/1868#issuecomment-7887179065) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
-2. 🗣 Commented on [#1865](https://github.com/totaldebug/atomic-calendar-revive/pull/1865#issuecomment-7887142648) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
-3. 🗣 Commented on [#1868](https://github.com/totaldebug/atomic-calendar-revive/issues/1868#issuecomment-7886657148) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
-4. 🎉 Merged PR [#1866](https://github.com/totaldebug/atomic-calendar-revive/pull/1866) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
-5. 💪 Opened PR [#1866](https://github.com/totaldebug/atomic-calendar-revive/pull/1866) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+1. 🔒 Closed issue [#1868](https://github.com/totaldebug/atomic-calendar-revive/issues/1868) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+2. 🎉 Merged PR [#1871](https://github.com/totaldebug/atomic-calendar-revive/pull/1871) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+3. 💪 Opened PR [#1871](https://github.com/totaldebug/atomic-calendar-revive/pull/1871) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+4. 🗣 Commented on [#1868](https://github.com/totaldebug/atomic-calendar-revive/issues/1868#issuecomment-7887179065) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
+5. 🗣 Commented on [#1865](https://github.com/totaldebug/atomic-calendar-revive/pull/1865#issuecomment-7887142648) in [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive)
 <!--END_SECTION:activity-->
 
 </details>
